@@ -45,27 +45,29 @@ Full-Stack Software Engineer experienced with JavaScript and TypeScript technolo
 
 ## Projects
 
-### 💍 HostGuest
-Web app for digital wedding invitations and guest management, allowing guests to submit RSVPs and leave celebratory messages while hosts track attendance via a dashboard.
-- Built with React, Leaflet, Node.js, Express, MongoDB, Mongoose
-- Designed and built the client-server architecture along with RESTful API endpoints and MongoDB schemas
-- Integrated interactive maps with Leaflet to display wedding venue locations clearly
-
-🔗 [Repository](https://github.com/victoryalhj/host-guest-wedding-platform) | [Live Demo](https://www.youtube.com/watch?v=pPEN3OKHHeY)
-
-*Built as a solo project*
-
----
-
 ### 🎯 DuoPick
 Web app that helps groups plan outings together, vote on ideas, and track shared budgets.
 - Built with React, Node.js, Koa, MongoDB, Mongoose
 - Implemented the PlanTab idea-creation flow, group voting logic, and REST API endpoints for creating, voting on, and archiving plans
 - Engineered chronological sorting for the ArchiveTab with archived plans persisted in MongoDB
 
-🔗 [Repository](https://github.com/victoryalhj/DuoPick)
+🔗 [Repository](https://github.com/victoryalhj/DuoPick) | [Live Demo](https://www.youtube.com/watch?v=pPEN3OKHHeY)
 
 *Built as part of a team*
+
+---
+
+### 💍 HostGuest
+Web app for digital wedding invitations and guest management, allowing guests to submit RSVPs and leave celebratory messages while hosts track attendance via a dashboard.
+- Built with React, Leaflet, Node.js, Express, MongoDB, Mongoose
+- Designed and built the client-server architecture along with RESTful API endpoints and MongoDB schemas
+- Integrated interactive maps with Leaflet to display wedding venue locations clearly
+
+🔗 [Repository](https://github.com/victoryalhj/host-guest-wedding-platform)
+
+*Built as a solo project*
+
+
 
 ---
 
