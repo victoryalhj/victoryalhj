@@ -51,7 +51,7 @@ Web app for digital wedding invitations and guest management, allowing guests to
 - Designed and built the client-server architecture along with RESTful API endpoints and MongoDB schemas
 - Integrated interactive maps with Leaflet to display wedding venue locations clearly
 
-🔗 [Repository](https://github.com/victoryalhj/host-guest-wedding-platform)
+🔗 [Repository](https://github.com/victoryalhj/host-guest-wedding-platform) | [Live Demo](https://www.youtube.com/watch?v=pPEN3OKHHeY)
 
 *Built as a solo project*
 
